@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | OSFAN</title>
+<meta name="description" content="Contacte a OSFAN en Tijuana: teléfono 664 329 7533, correo osfantj@gmail.com y WhatsApp. Electricidad, aire acondicionado y refrigeración.">
+<meta name="theme-color" content="#14304f">
+<link rel="icon" href="img/osfan-marca.png" type="image/png">
+<script>document.documentElement.className = "js";</script>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="progreso-scroll"></div>
+
+<header class="header">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="img/osfan-logo-horizontal.png" alt="OSFAN — Electricidad, Aire Acondicionado y Refrigeración"></a>
+    <nav class="nav" aria-label="Menú principal">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="sectores.html">Sectores</a>
+      <a href="mantenimiento.html">Mantenimiento</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="header__cta">
+      <a href="tel:+526643297533" class="btn btn--borde btn--telefono">664 329 7533</a>
+      <a href="cotizacion.html" class="btn btn--primario btn--cotizar">Cotizar</a>
+      <button class="hamburguesa" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-movil">
+  <a href="index.html">Inicio</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="sectores.html">Sectores</a>
+  <a href="mantenimiento.html">Mantenimiento</a>
+  <a href="proyectos.html">Proyectos</a>
+  <a href="contacto.html">Contacto</a>
+  <div class="nav-movil__acciones">
+    <a href="cotizacion.html" class="btn btn--primario btn--bloque">Solicitar cotización</a>
+    <a href="tel:+526643297533" class="btn btn--borde btn--bloque">Llamar 664 329 7533</a>
+    <a href="https://wa.me/526643297533" target="_blank" rel="noopener" class="btn btn--wa btn--bloque">WhatsApp</a>
+  </div>
+</div>
+
+<main>
+
+<section class="hero-interno">
+  <div class="contenedor">
+    <p class="miga"><a href="index.html">Inicio</a> › Contacto</p>
+    <h1>Contacto</h1>
+    <p>Escríbanos, llámenos o mándenos un WhatsApp.</p>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor">
+    <div class="grid--partido grid--partido--ancho">
+
+      <div class="revelar">
+        <span class="etiqueta">Escríbanos</span>
+        <h2>Cuéntenos qué necesita</h2>
+        <p>Llene los datos y le respondemos con la información o la propuesta que corresponda.</p>
+
+        <form class="formulario mt" data-envio data-asunto="Mensaje de contacto — sitio web OSFAN">
+          <div class="campos-2">
+            <div class="campo">
+              <label for="c-nombre">Nombre <span class="req">*</span></label>
+              <input id="c-nombre" name="nombre" data-etiqueta="Nombre" type="text" required placeholder="Su nombre">
+              <span class="error">Escriba su nombre.</span>
+            </div>
+            <div class="campo">
+              <label for="c-tel">Teléfono <span class="req">*</span></label>
+              <input id="c-tel" name="telefono" data-etiqueta="Teléfono" type="tel" required placeholder="664 000 0000">
+              <span class="error">Escriba un teléfono de contacto.</span>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="c-correo">Correo</label>
+            <input id="c-correo" name="correo" data-etiqueta="Correo" type="email" placeholder="correo@ejemplo.com">
+          </div>
+
+          <div class="campo">
+            <label for="c-servicio">Servicio requerido <span class="req">*</span></label>
+            <select id="c-servicio" name="servicio" data-etiqueta="Servicio requerido" required>
+              <option value="">Seleccione un servicio…</option>
+              <optgroup label="Electricidad">
+                <option>Electricidad residencial</option>
+                <option>Electricidad comercial</option>
+                <option>Electricidad industrial</option>
+                <option>Tableros eléctricos</option>
+                <option>Centros de carga</option>
+                <option>Iluminación</option>
+                <option>Diagnóstico eléctrico</option>
+              </optgroup>
+              <optgroup label="Aire acondicionado">
+                <option>Instalación de aire acondicionado</option>
+                <option>Mantenimiento de aire acondicionado</option>
+                <option>Reparación de aire acondicionado</option>
+                <option>Minisplits</option>
+                <option>Equipos paquete</option>
+              </optgroup>
+              <optgroup label="Refrigeración">
+                <option>Refrigeradores comerciales</option>
+                <option>Cámaras frías</option>
+                <option>Diagnóstico de refrigeración</option>
+                <option>Mantenimiento de refrigeración</option>
+              </optgroup>
+              <optgroup label="Otro">
+                <option>Contrato de mantenimiento</option>
+                <option>Otro / no estoy seguro</option>
+              </optgroup>
+            </select>
+            <span class="error">Elija el servicio que necesita.</span>
+          </div>
+
+          <div class="campo">
+            <label for="c-msj">Mensaje <span class="req">*</span></label>
+            <textarea id="c-msj" name="mensaje" data-etiqueta="Mensaje" required placeholder="Describa lo que necesita: tipo de espacio, equipo, qué está fallando…"></textarea>
+            <span class="error">Cuéntenos brevemente qué necesita.</span>
+          </div>
+
+          <div class="aviso">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            <span>Se abrió su programa de correo con el mensaje listo para enviar a <b>osfantj@gmail.com</b>. Si no se abrió, use el botón de WhatsApp o llámenos.</span>
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn btn--wa" data-enviar-wa>Enviar por WhatsApp</button>
+            <button type="submit" class="btn btn--primario btn--grande">Enviar mensaje</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="grid">
+        <a class="dato revelar" href="tel:+526643297533">
+          <span class="dato__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div class="dato__cuerpo"><b>Teléfono</b><p>664 329 7533</p><small>Toque para llamar</small></div>
+        </a>
+
+        <a class="dato revelar" data-retraso="1" href="https://wa.me/526643297533" target="_blank" rel="noopener">
+          <span class="dato__icono dato__icono--wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg></span>
+          <div class="dato__cuerpo"><b>WhatsApp</b><p>664 329 7533</p><small>Mándenos fotos de la falla</small></div>
+        </a>
+
+        <a class="dato revelar" data-retraso="2" href="mailto:osfantj@gmail.com">
+          <span class="dato__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <div class="dato__cuerpo"><b>Correo</b><p>osfantj@gmail.com</p><small>Cotizaciones y facturación</small></div>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris">
+  <div class="contenedor">
+    <div class="cta-final revelar">
+      <h2>¿Prefiere una cotización formal?</h2>
+      <p>Use el formulario de cotización rápida: nos manda el detalle y las fotos, y le regresamos la propuesta.</p>
+      <div class="botonera botonera--centrada">
+        <a href="cotizacion.html" class="btn btn--claro btn--grande">Ir a cotización rápida</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="contenedor">
+    <div class="footer__grid">
+      <div>
+        <a class="footer__logo" href="index.html"><img src="img/osfan-logo-horizontal.png" alt="OSFAN"></a>
+        <p>Electricidad, aire acondicionado y refrigeración para casa, comercio e industria en Tijuana y zona conurbada.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="sectores.html">Sectores</a></li>
+          <li><a href="mantenimiento.html">Mantenimiento</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="servicios.html#electricidad">Electricidad</a></li>
+          <li><a href="servicios.html#aire">Aire acondicionado</a></li>
+          <li><a href="servicios.html#refrigeracion">Refrigeración</a></li>
+          <li><a href="mantenimiento.html">Contratos</a></li>
+          <li><a href="cotizacion.html">Cotización rápida</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+526643297533">664 329 7533</a></li>
+          <li><a href="mailto:osfantj@gmail.com">osfantj@gmail.com</a></li>
+          <li><a href="https://wa.me/526643297533" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__abajo">
+      <span>© <span data-anio>2026</span> OSFAN. Todos los derechos reservados.</span>
+      <span>Tijuana, Baja California</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
