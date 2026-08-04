@@ -1,0 +1,7 @@
+# Archivos de trabajo del logo (no los usa el sitio publicado)
+originales-logo/
+
+# Basura de Windows / OneDrive
+Thumbs.db
+desktop.ini
+.DS_Store
